@@ -1,4 +1,4 @@
-# halostatue/fish-macports
+# `halostatue/fish-macports`
 
 [![Version][version]](https://github.com/halostatue/fish-macports/releases)
 [![MIT](https://img.shields.io/badge/licence-MIT-blue?style=for-the-badge "MIT")](https://github.com/halostatue/fish-macports/blob/main/LICENCE.md)
@@ -20,9 +20,9 @@ fisher install halostatue/fish-macports@v1
 
 ## Startup Configuration (`conf.d`)
 
-The configuration file for fish-macports will detect the presence of the `port`
-executable (at `/opt/local/bin/port`) and place the MacPorts binary paths in
-`$PATH`.
+The configuration file for fish-macports will detect the presence of the
+`port` executable (at `/opt/local/bin/port`) and place the MacPorts binary
+paths in `$PATH`.
 
 ### `$PATH` Configuration
 
